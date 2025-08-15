@@ -1,0 +1,5 @@
+// Top-level Gradle file
+// Android Gradle Plugin and Kotlin versions are declared via the plugin DSL in :app
+allprojects {
+    // No additional configuration needed
+}

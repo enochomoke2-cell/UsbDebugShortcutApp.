@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">USB Debug Shortcut</string>
+    <string name="add_shortcut">Add USB Debugging Shortcut</string>
+    <string name="open_now">Open Developer Options Now</string>
+    <string name="shortcut_label">USB Debugging</string>
+    <string name="shortcut_long_label">Open USB Debugging (Developer Options)</string>
+    <string name="shortcut_desc">Quick access to Developer Options where USB debugging is located.</string>
+</resources>
